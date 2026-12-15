@@ -253,7 +253,7 @@ nr,stereotyp,status_story,status_audio,seconds,status_pic,status_video,status_cl
 252,Schultüte,X,X,45,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1795006129/stereotypen/0252_vid_Schult%C3%BCte.mp4,X,,
 253,Kuckucksuhr,X,X,46,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1797367886/stereotypen/0253_vid_Kuckucksuhr.mp4,X,,
 254,Campingurlaub,X,X,44,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1797368103/stereotypen/0254_vid_Campingurlaub.mp4,X,,
-255,Spaghettieis,X,X,48,X,,,X,,
+255,Spaghettieis,X,X,48,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1797368430/stereotypen/0255_vid_Spaghettieis.mp4,X,,
 256,Döner macht schöner,X,X,45,,,,X,,
 257,Flohmarkt,X,X,48,,,,X,,
 258,Sozialstaat,X,X,48,,,,X,,
