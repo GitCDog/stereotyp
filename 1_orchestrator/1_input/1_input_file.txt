@@ -256,7 +256,7 @@ nr,stereotyp,status_story,status_audio,seconds,status_pic,status_video,status_cl
 255,Spaghettieis,X,X,48,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1797368430/stereotypen/0255_vid_Spaghettieis.mp4,X,,
 256,Döner macht schöner,X,X,45,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1797980475/stereotypen/0256_vid_D%C3%B6ner%20macht%20sch%C3%B6ner.mp4,X,,
 257,Flohmarkt,X,X,48,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1797980620/stereotypen/0257_vid_Flohmarkt.mp4,X,,
-258,Sozialstaat,X,X,48,X,,,X,,
+258,Sozialstaat,X,X,48,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1797980752/stereotypen/0258_vid_Sozialstaat.mp4,X,,
 259,Ausländer willkommen,X,X,46,,,,X,,
 260,Hartz IV,X,X,43,X,,,X,,
 261,Spritpreise,X,X,50,X,X,,X,X,
