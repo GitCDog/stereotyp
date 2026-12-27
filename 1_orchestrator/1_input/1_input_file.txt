@@ -263,7 +263,7 @@ nr,stereotyp,status_story,status_audio,seconds,status_pic,status_video,status_cl
 262,Steuern überall,X,X,48,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1798391002/stereotypen/0262_vid_Steuern%20%C3%BCberall.mp4,X,,
 263,Handwerker-Termin,X,X,53,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1798391173/stereotypen/0263_vid_Handwerker-Termin.mp4,X,,
 264,Arbeitsamt,X,X,48,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1798391369/stereotypen/0264_vid_Arbeitsamt.mp4,X,,
-265,Tür mit Ellbogen aufmachen,X,X,49,X,,,X,,
+265,Tür mit Ellbogen aufmachen,X,X,49,X,X,https://res.cloudinary.com/dekvcn9el/video/upload/v1798391529/stereotypen/0265_vid_T%C3%BCr%20mit%20Ellbogen%20aufmachen.mp4,X,,
 266,Energiewende,X,X,46,X,,,X,,
 267,Grüne Energie,X,X,43,,,,X,,
 268,Sperrmüll,X,X,45,,,,X,,
