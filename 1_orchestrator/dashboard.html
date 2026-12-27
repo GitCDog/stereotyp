@@ -80,8 +80,8 @@
             justify-content: center;
             color: white;
             font-weight: bold;
-            width: 83%;
-            min-width: 83%;
+            width: 84%;
+            min-width: 84%;
             transition: width 0.4s;
         }
         .log-box {
@@ -478,33 +478,33 @@
             <div class="pie-legend">
                 <div class="legend-item">
                     <span class="legend-dot" style="background:#1a4d2e"></span>
-                    Gepostet: 263
+                    Gepostet: 286
                 </div>
                 <div class="legend-item">
                     <span class="legend-dot" style="background:#22c55e"></span>
-                    Bereit zum Posten: 50
+                    Bereit zum Posten: 43
                 </div>
                 <div class="legend-item">
                     <span class="legend-dot" style="background:#fbbf24"></span>
-                    Unvollständig: 148
+                    Unvollständig: 136
                 </div>
             </div>
         </div>
 
         <div class="stats">
-            <div class="stat-box"><h3>Gesamt</h3><div class="val">461</div></div>
-            <div class="stat-box"><h3>Story ✓</h3><div class="val">461</div></div>
-            <div class="stat-box"><h3>Caption ✓</h3><div class="val">458</div></div>
-            <div class="stat-box"><h3>Audio ✓</h3><div class="val">375</div></div>
-            <div class="stat-box"><h3>Bild ✓</h3><div class="val">313</div></div>
-            <div class="stat-box"><h3>Video ✓</h3><div class="val">313</div></div>
-            <div class="stat-box"><h3>Gepostet ✓</h3><div class="val">263</div></div>
+            <div class="stat-box"><h3>Gesamt</h3><div class="val">465</div></div>
+            <div class="stat-box"><h3>Story ✓</h3><div class="val">465</div></div>
+            <div class="stat-box"><h3>Caption ✓</h3><div class="val">461</div></div>
+            <div class="stat-box"><h3>Audio ✓</h3><div class="val">379</div></div>
+            <div class="stat-box"><h3>Bild ✓</h3><div class="val">329</div></div>
+            <div class="stat-box"><h3>Video ✓</h3><div class="val">329</div></div>
+            <div class="stat-box"><h3>Gepostet ✓</h3><div class="val">286</div></div>
         </div>
 
         <div class="progress-section">
-            <strong>Gesamtfortschritt (83%)</strong>
+            <strong>Gesamtfortschritt (84%)</strong>
             <div class="progress-bar">
-                <div class="progress-fill">83%</div>
+                <div class="progress-fill">84%</div>
             </div>
         </div>
 
@@ -550,10 +550,11 @@
         <div class="reihenfolge-card">
             <h3>
                 <span>📋 Posting-Reihenfolge</span>
-                <span id="rqCount" style="font-size:11px;color:#888;font-weight:400;">0 Stories</span>
+                <span id="rqCount" style="font-size:11px;color:#888;font-weight:400;">1 Stories</span>
             </h3>
             <table class="reihenfolge-table" id="reihenfolgeTable">
-                <tr><td colspan="3" class="rq-empty">Reihenfolge ist leer</td></tr>
+                <tr><td class="rq-pos">1</td><td class="rq-nr">#365</td><td class="rq-name">Der schönste Adventskranz</td></tr>
+
             </table>
         </div>
 
@@ -3826,7 +3827,7 @@
                     </td>
                     <td class="center rq-col" data-nr="177"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">178</td>
                     <td class="name cell-lightgreen">Technojunge<span class="eye-btn" data-nr="178" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Techno – Musik oder Lärm?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -3838,13 +3839,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="178" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="178" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="178" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="178" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="178"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">179</td>
                     <td class="name cell-lightgreen">Love Parade<span class="eye-btn" data-nr="179" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Love Parade – war das die beste Zeit?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -3856,13 +3857,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="179" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="179" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="179" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="179" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="179"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">180</td>
                     <td class="name cell-lightgreen">Buffaloschuhe<span class="eye-btn" data-nr="180" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Buffaloschuhe sind zurück?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -3874,13 +3875,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="180" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="180" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="180" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="180" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="180"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">181</td>
                     <td class="name cell-lightgreen">Klimakleber<span class="eye-btn" data-nr="181" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Klimakleben – Held oder Verbrecher?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -3892,7 +3893,7 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="181" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="181" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="181" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="181" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
@@ -4186,7 +4187,7 @@
                     </td>
                     <td class="center rq-col" data-nr="197"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">198</td>
                     <td class="name cell-lightgreen">Schwarzarbeit<span class="eye-btn" data-nr="198" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Schwarzarbeit – macht das jeder?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4198,7 +4199,7 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="198" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="198" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="198" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="198" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
@@ -4276,7 +4277,7 @@
                     </td>
                     <td class="center rq-col" data-nr="202"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">203</td>
                     <td class="name cell-lightgreen">Bierzelt<span class="eye-btn" data-nr="203" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Bierzelt – Kultur oder Chaos?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4288,13 +4289,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="203" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="203" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="203" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="203" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="203"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">204</td>
                     <td class="name cell-lightgreen">Bauchladen JGA<span class="eye-btn" data-nr="204" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="JGA Bauchladen – wer kauft das?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4306,13 +4307,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="204" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="204" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="204" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="204" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="204"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">205</td>
                     <td class="name cell-lightgreen">Sonntagsgarten<span class="eye-btn" data-nr="205" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Sonntag im Garten – Pflicht oder Freiheit?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4324,13 +4325,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="205" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="205" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="205" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="205" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="205"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">206</td>
                     <td class="name cell-lightgreen">Karmapunkte<span class="eye-btn" data-nr="206" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Karma – glaubst du daran?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4342,13 +4343,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="206" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="206" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="206" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="206" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="206"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">207</td>
                     <td class="name cell-lightgreen">Wahlversprechen<span class="eye-btn" data-nr="207" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Wahlversprechen – werden die gehalten?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4360,13 +4361,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="207" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="207" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="207" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="207" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="207"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">208</td>
                     <td class="name cell-lightgreen">Kurzarmhemd<span class="eye-btn" data-nr="208" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Kurzarmhemd – modisch oder nicht?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4378,13 +4379,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="208" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="208" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="208" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="208" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="208"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">209</td>
                     <td class="name cell-lightgreen">Karohemd<span class="eye-btn" data-nr="209" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Karohemd – Holzfäller oder Hipster?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4396,13 +4397,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="209" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="209" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="209" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="209" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="209"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">210</td>
                     <td class="name cell-lightgreen">Spaghetti Bolognese<span class="eye-btn" data-nr="210" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Ist deutsche Bolognese eine Beleidigung?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4414,13 +4415,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="210" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="210" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="210" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="210" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="210"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">211</td>
                     <td class="name cell-lightgreen">IKEA<span class="eye-btn" data-nr="211" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="IKEA-Sonntag – Pflicht für Deutsche?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4432,13 +4433,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="211" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="211" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="211" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="211" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="211"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">212</td>
                     <td class="name cell-lightgreen">Lidl<span class="eye-btn" data-nr="212" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Lidl – schämst du dich?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4450,13 +4451,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="212" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="212" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="212" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="212" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="212"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">213</td>
                     <td class="name cell-lightgreen">Aldi<span class="eye-btn" data-nr="213" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Aldi-Mittelgang – wer kauft das wirklich?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4468,13 +4469,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="213" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="213" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="213" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="213" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="213"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">214</td>
                     <td class="name cell-lightgreen">Rewe<span class="eye-btn" data-nr="214" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Rewe – zu teuer dafür?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4486,13 +4487,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="214" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="214" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="214" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="214" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="214"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">215</td>
                     <td class="name cell-lightgreen">Edeka<span class="eye-btn" data-nr="215" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Edeka – wo kaufst du wirklich ein?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4504,13 +4505,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="215" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="215" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="215" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="215" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="215"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">216</td>
                     <td class="name cell-lightgreen">Spar<span class="eye-btn" data-nr="216" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Spar – gibt es den noch?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4522,13 +4523,13 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="216" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="216" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="216" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="216" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
                     <td class="center rq-col" data-nr="216"></td>
                 </tr>
-                <tr class="row-ready">
+                <tr class="row-posted">
                     <td class="num cell-lightgreen">217</td>
                     <td class="name cell-lightgreen">Norma<span class="eye-btn" data-nr="217" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Norma – wer geht da hin?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
@@ -4540,7 +4541,7 @@
                     <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
-                        <button class="insta-btn " data-nr="217" onclick="smartPost(this)">Post</button>
+                        <button class="insta-btn active" data-nr="217" onclick="smartPost(this)">✓ Gepostet</button>
                         <button class="queue-btn" data-nr="217" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
                         <button class="reset-btn" data-nr="217" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
                     </td>
@@ -5176,16 +5177,16 @@
                     </td>
                     <td class="center rq-col" data-nr="252"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">253</td>
                     <td class="name cell-lightgreen">Kuckucksuhr<span class="eye-btn" data-nr="253" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Kuckucksuhr – kitschig oder Kulturgut?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">46</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="253" onclick="smartPost(this)">Post</button>
@@ -5194,16 +5195,16 @@
                     </td>
                     <td class="center rq-col" data-nr="253"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">254</td>
                     <td class="name cell-lightgreen">Campingurlaub<span class="eye-btn" data-nr="254" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Camping – Urlaub oder Strafe?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">44</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="254" onclick="smartPost(this)">Post</button>
@@ -5212,16 +5213,16 @@
                     </td>
                     <td class="center rq-col" data-nr="254"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">255</td>
                     <td class="name cell-lightgreen">Spaghettieis<span class="eye-btn" data-nr="255" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Spaghettieis ist eine deutsche Erfindung?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">48</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="255" onclick="smartPost(this)">Post</button>
@@ -5230,16 +5231,16 @@
                     </td>
                     <td class="center rq-col" data-nr="255"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">256</td>
                     <td class="name cell-lightgreen">Döner macht schöner<span class="eye-btn" data-nr="256" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Döner macht schöner – stimmt das?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">45</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="256" onclick="smartPost(this)">Post</button>
@@ -5248,16 +5249,16 @@
                     </td>
                     <td class="center rq-col" data-nr="256"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">257</td>
                     <td class="name cell-lightgreen">Flohmarkt<span class="eye-btn" data-nr="257" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Flohmarkt – Schatz oder Sondermüll?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">48</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="257" onclick="smartPost(this)">Post</button>
@@ -5266,16 +5267,16 @@
                     </td>
                     <td class="center rq-col" data-nr="257"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">258</td>
                     <td class="name cell-lightgreen">Sozialstaat<span class="eye-btn" data-nr="258" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Sozialstaat – wer zahlt den eigentlich?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">48</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="258" onclick="smartPost(this)">Post</button>
@@ -5284,16 +5285,16 @@
                     </td>
                     <td class="center rq-col" data-nr="258"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">259</td>
                     <td class="name cell-lightgreen">Ausländer willkommen<span class="eye-btn" data-nr="259" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Ausländer willkommen – oder doch nicht?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">46</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="259" onclick="smartPost(this)">Post</button>
@@ -5302,16 +5303,16 @@
                     </td>
                     <td class="center rq-col" data-nr="259"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">260</td>
                     <td class="name cell-lightgreen">Hartz IV<span class="eye-btn" data-nr="260" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Hartz IV – Schande oder Sicherheit?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">43</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="260" onclick="smartPost(this)">Post</button>
@@ -5338,16 +5339,16 @@
                     </td>
                     <td class="center rq-col" data-nr="261"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">262</td>
                     <td class="name cell-lightgreen">Steuern überall<span class="eye-btn" data-nr="262" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Warum zahlen wir so viele Steuern?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">48</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="262" onclick="smartPost(this)">Post</button>
@@ -5356,16 +5357,16 @@
                     </td>
                     <td class="center rq-col" data-nr="262"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">263</td>
                     <td class="name cell-lightgreen">Handwerker-Termin<span class="eye-btn" data-nr="263" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Sechs Monate auf den Handwerker warten – normal?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">53</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="263" onclick="smartPost(this)">Post</button>
@@ -5374,16 +5375,16 @@
                     </td>
                     <td class="center rq-col" data-nr="263"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">264</td>
                     <td class="name cell-lightgreen">Arbeitsamt<span class="eye-btn" data-nr="264" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Arbeitsamt – Hilfe oder Demütigung?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">48</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="264" onclick="smartPost(this)">Post</button>
@@ -5392,16 +5393,16 @@
                     </td>
                     <td class="center rq-col" data-nr="264"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">265</td>
                     <td class="name cell-lightgreen">Tür mit Ellbogen aufmachen<span class="eye-btn" data-nr="265" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Türen mit dem Ellbogen aufmachen – macht das jeder?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">49</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="265" onclick="smartPost(this)">Post</button>
@@ -5410,16 +5411,16 @@
                     </td>
                     <td class="center rq-col" data-nr="265"></td>
                 </tr>
-                <tr class="row-incomplete">
+                <tr class="row-ready">
                     <td class="num cell-lightgreen">266</td>
                     <td class="name cell-lightgreen">Energiewende<span class="eye-btn" data-nr="266" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Energiewende – klappt das wirklich?" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
                     <td class="center cell-lightgreen">46</td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
-                    <td class="status-cell"></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
                     <td class="status-cell"><span class="blk blk-yellow"></span></td>
                     <td class="center" style="white-space:nowrap;">
                         <button class="insta-btn " data-nr="266" onclick="smartPost(this)">Post</button>
@@ -8938,6 +8939,78 @@
                     </td>
                     <td class="center rq-col" data-nr="2099"></td>
                 </tr>
+                <tr class="row-posted">
+                    <td class="num cell-lightgreen">362</td>
+                    <td class="name cell-lightgreen">Arbeitslos durch KI<span class="eye-btn" data-nr="362" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Arbeitslos durch KI" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="center cell-lightgreen">57</td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
+                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
+                    <td class="center" style="white-space:nowrap;">
+                        <button class="insta-btn active" data-nr="362" onclick="smartPost(this)">✓ Gepostet</button>
+                        <button class="queue-btn" data-nr="362" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
+                        <button class="reset-btn" data-nr="362" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
+                    </td>
+                    <td class="center rq-col" data-nr="362"></td>
+                </tr>
+                <tr class="row-posted">
+                    <td class="num cell-lightgreen">363</td>
+                    <td class="name cell-lightgreen">Weihnachtskalender<span class="eye-btn" data-nr="363" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Weihnachtskalender" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="center cell-lightgreen">51</td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
+                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
+                    <td class="center" style="white-space:nowrap;">
+                        <button class="insta-btn active" data-nr="363" onclick="smartPost(this)">✓ Gepostet</button>
+                        <button class="queue-btn" data-nr="363" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
+                        <button class="reset-btn" data-nr="363" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
+                    </td>
+                    <td class="center rq-col" data-nr="363"></td>
+                </tr>
+                <tr class="row-posted">
+                    <td class="num cell-lightgreen">364</td>
+                    <td class="name cell-lightgreen">Weihnachtsgeschenke auf den letzten Drücker<span class="eye-btn" data-nr="364" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Weihnachtsgeschenke auf den letzten Drücker" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="center cell-lightgreen">56</td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class='blk blk-green'></span></td>
+                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
+                    <td class="center" style="white-space:nowrap;">
+                        <button class="insta-btn active" data-nr="364" onclick="smartPost(this)">✓ Gepostet</button>
+                        <button class="queue-btn" data-nr="364" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
+                        <button class="reset-btn" data-nr="364" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
+                    </td>
+                    <td class="center rq-col" data-nr="364"></td>
+                </tr>
+                <tr class="row-incomplete">
+                    <td class="num cell-lightgreen">365</td>
+                    <td class="name cell-lightgreen">Der schönste Adventskranz<span class="eye-btn" data-nr="365" onmouseenter="showStory(this)" onmouseleave="hideStory()" onclick="copyPrompt(this)" title="Klick = Prompt kopieren">👁</span><span class="eye-btn title-eye-btn" data-title="Der schönste Adventskranz" onmouseenter="showTitle(this)" onmouseleave="hideTitle()" style="font-size:16px;">🏷</span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="status-cell cell-done"><span class="blk blk-green"></span></td>
+                    <td class="center cell-lightgreen">64</td>
+                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
+                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
+                    <td class="status-cell"></td>
+                    <td class="status-cell"><span class="blk blk-yellow"></span></td>
+                    <td class="center" style="white-space:nowrap;">
+                        <button class="insta-btn " data-nr="365" onclick="smartPost(this)">Post</button>
+                        <button class="queue-btn" data-nr="365" onclick="openQueueModal(this)" title="In Reihenfolge einreihen">☰</button>
+                        <button class="reset-btn" data-nr="365" onclick="resetVideo(this)" title="Video zurücksetzen (neu generieren)">🔄</button>
+                    </td>
+                    <td class="center rq-col" data-nr="365"><span class="rq-badge">1</span></td>
+                </tr>
                 </tbody>
             </table>
         </div>
@@ -8950,9 +9023,9 @@
         if (!canvas) return;
         var ctx = canvas.getContext('2d');
         var data = [
-            { v: 263,     c: '#1a4d2e' },
-            { v: 50,      c: '#22c55e' },
-            { v: 148, c: '#fbbf24' }
+            { v: 286,     c: '#1a4d2e' },
+            { v: 43,      c: '#22c55e' },
+            { v: 136, c: '#fbbf24' }
         ];
         var total = data.reduce(function(s, d) { return s + d.v; }, 0);
         if (total === 0) return;
@@ -9190,7 +9263,7 @@
     updateServerStatus();
     setInterval(updateServerStatus, 30000);
 
-    const NR_LOOKUP = {"1": "Die Funktionskleidung", "2": "Die Direktheit", "3": "Die Tatort-Religiosit\u00e4t", "4": "Sto\u00dfl\u00fcften", "5": "Hausschuhe f\u00fcr G\u00e4ste", "6": "Das haben wir schon immer so gemacht", "7": "Dienst ist Dienst", "8": "Der Hefter-Fetisch", "9": "Termintreue", "10": "Laminier-Wahn", "11": "Die Brot-Kultur", "12": "Schorle-Alles", "13": "Spargelzeit", "14": "Abendbrot", "15": "Die Ampel-Disziplin", "16": "Direktheit", "17": "Das Auto als Heiligtum", "18": "M\u00fclltrennung als Extremsport", "19": "Kein Bargeld, keine Chance", "20": "Die Vereinsmeierei", "21": "Der Mallorca-Kegelclub", "22": "Sandalen mit Socken", "23": "Die Wandergruppe \u201eAlpengl\u00fcck\u201c", "24": "Der Handtuch-Reservierer", "25": "Der Berliner Techno-Hipster", "26": "Der \u201eVanlife\u201d-Aussteiger", "27": "Der Elektroauto-Missionar", "28": "Der Fitness-Influencer aus dem Dorf", "29": "Der Blockwart-Nachbar", "30": "Der Anzeige ist raus-Typ", "31": "Der DB-Wutb\u00fcrger", "32": "Der Grillmeister", "33": "Die Bio-Mami", "34": "Der Feierabendbier-Verteidiger", "35": "Der Wiesn-Tourist", "36": "Der Sparkassen-Anleger", "37": "Die Kehrwoche-Aufsicht", "38": "Der passiv-aggressive Treppenhaus-Zettel", "39": "Das \u201eMahlzeit\u201c-Rufen im B\u00fcroflur", "40": "Die Angst vor \u201eDurchzug\u201c", "41": "Der Kassen-Stress (Einr\u00e4umen gegen die Zeit)", "42": "\u201eTja\u201c \u2013 Die universelle Antwort", "43": "Der Schilderwald-Verteidiger", "44": "Die \u201eWo kommen Sie eigentlich her\u201c-Frage", "45": "Der Baumarkt-Samstag", "46": "P\u00fcnktlichkeit (5 Min. vor der Zeit)", "47": "Der \u201eHaben wir das schriftlich\u201c-Kollege", "48": "Die Sonntagsruhe-Polizei", "49": "Der Fahrradweg-Sheriff", "50": "Die \u00dcber-Versicherung f\u00fcr alles", "51": "Die Pfandflaschen-Jagd", "52": "Die Ruhe im Speisewagen", "53": "Der Umzugs-Helfer-Stress", "54": "Die Parkplatz-Suche", "55": "Der Versicherungs-Check", "56": "Die deutsche Gr\u00fcndlichkeit", "57": "Der Kaffee-Snob", "58": "Die Fensterputz-Eskalation", "59": "Der Vereinsausflug", "60": "Die Handtuch-Mafia", "61": "Der \u201eDas ist doch noch gut\u201c-Sparer", "62": "Der \u201eWir fahren \u00fcber Nacht\u201c-Urlauber", "63": "Der Beh\u00f6rden-Marathon", "64": "Der \u201eAlles Bio, oder was\u201c-Eink\u00e4ufer", "65": "Der Tatort-Experte", "66": "Der Sonntags-Spazierg\u00e4nger", "67": "Der Hobby-Meteorologe (Regenradar-Check)", "68": "Die \u201eNur gucken\u201d-Shopping-Tour", "69": "Der \u201eDas ist deutsche Wertarbeit\u201d-Sager", "70": "Der Kleingarten-Vorstand", "71": "Das Fax-Ger\u00e4t im Amt", "72": "\u201eSchatzi\u201c-Paare im Partnerlook", "73": "Der Laubbl\u00e4ser-Fanatiker", "74": "Die Landlust-Idylle-Leserin", "75": "Der \u201eWir schenken uns nichts\u201c-L\u00fcgner", "76": "\u201eBier ist ein Grundnahrungsmittel\u201c", "77": "Der Kreuzfahrt-Rentner", "78": "Die Funkloch-Verzweiflung im Zug", "79": "Der \u201eFr\u00fcher war mehr Lametta\u201c-Nostalgiker", "80": "Der \u201eDarf ich mal vorbei\u201c-Dr\u00e4ngler", "81": "Der Schnitzel-Gr\u00f6\u00dfen-Check", "82": "\u201eMan g\u00f6nnt sich ja sonst nichts\u201c", "83": "Der Flohmarkt-Feilscher", "84": "Der \u201eOrdnung muss sein\u201c-Vermieter", "85": "Die \u201eDarf man das noch sagen\u201c-Runde", "86": "Der \u201eIch hab das im Internet gelesen\u201c-Experte", "87": "Parkplatz-Reservieren mit dem K\u00f6rper", "88": "Der \u201eMorgenstund hat Gold im Mund\u201c-Typ", "89": "Der Adventskranz-Wettbewerb", "90": "Der \u201eDas wird man wohl noch sagen d\u00fcrfen\u201c-Stammtischler", "91": "Der \u201eIch bin kein Experte, aber...\u201c-Besserwisser", "92": "Die \u201eWir m\u00fcssen uns mal wieder treffen\u201c-L\u00fcge", "93": "Der \u201eDamals im Ferienlager\u201c-Erz\u00e4hler", "94": "Der \u201eDas lohnt sich nicht mehr\u201c-Rentner", "95": "Der \u201eIch hab\u2019s euch ja gesagt\u201c-Pessimist", "96": "Der \u201eDas ist mir zu modern\u201c-Verweigerer", "97": "Der \u201eWir sind doch alle erwachsen\u201c-Konfliktscheue", "98": "Der \u201eDas war ein Schn\u00e4ppchen\u201c-Angeber", "99": "Der \u201eIch kenn da jemanden\u201c-Netzwerker", "100": "Der \u201eEigentlich bin ich ja ganz anders\u201c-Selbstbetr\u00fcger", "101": "Talahon", "102": "Wehrdienstverweigerer", "103": "Bali Yoga Retreat", "104": "Vibe Coder", "105": "Chaya in Frankfurt", "106": "Betriebsrat", "107": "Porschefahrer", "108": "Thermomix", "109": "Digga", "110": "Katzenmami", "111": "Mops", "112": "Klimaaktivist", "113": "DSGVO", "114": "Pattaya Urlaub", "115": "Bierleiche", "116": "Pilates", "117": "Mein Nervensystem", "118": "Longevity Trend", "119": "Verschw\u00f6rungstheoretiker", "120": "Bitcoin Maxi", "121": "Gendern", "122": "Das Arschgeweih", "123": "Das Augenbrauenpiercing", "124": "Chaya sagt mach kein Auge", "125": "Klopapierrolle", "126": "Handschlag als Gru\u00df", "127": "Haartransplantation T\u00fcrkei", "128": "Proteinprodukte Regal", "129": "Demeter", "130": "Des deutschen liebstes Kind", "131": "Shisha Boys", "132": "Das Du anbieten", "133": "OnlyFans Girl", "134": "Stringtanga 2nd Hand Ebay", "135": "Tinder Girl", "136": "Tinder Guy", "137": "Tinder Date sieht anders aus", "138": "Wer zahlt beim Tinder Date", "139": "GNTM Fan", "140": "Gym Girl", "141": "Gym Guy", "142": "Hyrox", "143": "Tight Pants Typ", "144": "Bachata T\u00e4nzer", "145": "Bachata T\u00e4nzerin", "146": "Twerkerin", "147": "DJ Fan Girl", "148": "DJ Fan Guy", "149": "Kiffer", "150": "Deutschrapper", "151": "Bootsschuhe", "152": "Zu alt f\u00fcr Skaterklamotten", "153": "Mama und Tochter in Disko", "154": "Fj\u00e4llr\u00e4ven K\u00c5NKEN Rucksack", "155": "20 Kaffee am Tag", "156": "Tussi mit vielen kleinen Tattoos", "157": "Veganes Steak", "158": "Papierstrohhalm", "159": "Pornos\u00fcchtiger", "160": "Unfallgaffer", "161": "Botox Frau", "162": "Botox Mann", "163": "Alternative Lifestyle", "164": "Silikonbr\u00fcste", "165": "Face Lifting", "166": "Schlauchboot Lippen", "167": "Fake Louis Vuitton Tasche", "168": "TikTok S\u00fcchtig", "169": "Insta S\u00fcchtig", "170": "Hipster", "171": "Jutebeutel", "172": "Rocker", "173": "Biker Gruss", "174": "Silberl\u00f6ffel im Mund", "175": "Gammler", "176": "GEZ", "177": "Technom\u00e4dchen", "178": "Technojunge", "179": "Love Parade", "180": "Buffaloschuhe", "181": "Klimakleber", "182": "CDU", "183": "SPD", "184": "FDP", "185": "Die Gr\u00fcnen", "186": "AFD", "187": "Junge Union", "188": "B\u00fcrokratie", "189": "Hauptschule", "190": "Realschule", "191": "Gymnasium", "192": "Waldorfschule", "193": "Privatschule", "194": "Gesamtschule", "195": "Sonderschule", "196": "Berufsschule", "197": "Home Office", "198": "Schwarzarbeit", "199": "Baustelle", "200": "Tankstelle", "201": "Boxautomat", "202": "Autoscooter", "203": "Bierzelt", "204": "Bauchladen JGA", "205": "Sonntagsgarten", "206": "Karmapunkte", "207": "Wahlversprechen", "208": "Kurzarmhemd", "209": "Karohemd", "210": "Spaghetti Bolognese", "211": "IKEA", "212": "Lidl", "213": "Aldi", "214": "Rewe", "215": "Edeka", "216": "Spar", "217": "Norma", "218": "Tegut", "219": "Penny", "220": "Netto", "221": "Corona Leugner", "222": "Long Covid", "223": "Hypochonder", "224": "Fu\u00dfballfan", "225": "Hobbyg\u00e4rtner", "226": "Bierk\u00f6nig", "227": "Trichtersaufen", "228": "J\u00e4gerbomb", "229": "Hobby Horsing", "230": "Smart Home", "231": "rasierte Arme", "232": "Augenkontakt beim Ansto\u00dfen", "233": "Sitzfussballer", "234": "deutsche K\u00fcche", "235": "Negerkuss", "236": "Faxger\u00e4t", "237": "Ruhetag", "238": "Heimwerker nach 22 Uhr", "239": "Reinheitsgebot", "240": "Sauna", "241": "Kollege in Sauna", "242": "Kaffee und Kuchen", "243": "Helene Fischer", "244": "Florian Silbereisen", "245": "Gartenzwerg", "246": "Antifa", "247": "Politische Korrektheit", "248": "IG Metall", "249": "Fasching", "250": "Karneval", "251": "Wandteller", "252": "Schult\u00fcte", "253": "Kuckucksuhr", "254": "Campingurlaub", "255": "Spaghettieis", "256": "D\u00f6ner macht sch\u00f6ner", "257": "Flohmarkt", "258": "Sozialstaat", "259": "Ausl\u00e4nder willkommen", "260": "Hartz IV", "261": "Spritpreise", "262": "Steuern \u00fcberall", "263": "Handwerker-Termin", "264": "Arbeitsamt", "265": "T\u00fcr mit Ellbogen aufmachen", "266": "Energiewende", "267": "Gr\u00fcne Energie", "268": "Sperrm\u00fcll", "269": "Atomkraft", "270": "Schrebergarten", "271": "Balkonien", "272": "Bibione Urlaub", "273": "Silvesterknaller", "274": "Spieleabend", "275": "Mensch \u00e4rgere dich nicht", "276": "Brettspiele", "277": "Gesellschaftsabend", "278": "Kolleginnen", "279": "Deutscher Small Talk", "280": "Hundemama", "281": "Deutscher Schlager", "282": "M\u00fcsli", "283": "Nahrungserg\u00e4nzungsmittel", "284": "Feierabendbier", "285": "Datenschutz", "286": "Heizkosten", "287": "E-Scooter", "288": "Deutsche Bahn", "289": "Ja ja", "290": "Weihnachtsmarktpreise", "291": "Stadtbilddebatte", "292": "DSDS-Fan", "293": "Alles Toxisch", "294": "people pleaser", "295": "Basic Bee", "296": "Fr\u00fchst\u00fcck ans Bett", "297": "Friedrich Merz", "298": "B\u00fcrgergeld", "299": "Die Linke", "300": "Ferrari Luce", "301": "Eastpack-Rucksack", "302": "Virtue Signaling", "303": "Nagel Tips", "304": "D\u00f6nerbude", "305": "D\u00f6ner mit alles und scharf", "306": "Body Shaming", "307": "Ja Schatz", "308": "Schatz, lass uns das analysieren", "309": "Birkenstocks", "310": "Barber Shop", "311": "Dreads", "312": "Waxing", "313": "Sugaring", "314": "Lasern", "315": "T\u00fcrkeireise", "316": "T\u00fcrkeireise inkl. Haartransplantation", "317": "Socken und Boxer neben dem Bett", "318": "Elon verklagt ZDF, zurecht!", "319": "Christiano Ronaldo", "320": "Ventilator statt Klimaanlage in Deutschland", "321": "Heidi Reichninnek", "322": "Dachgeschosswohnung", "323": "Selbst\u00e4ndigkeit", "324": "Jens Spahn", "325": "WM Finale 2026", "326": "Warum tritt nur Jens Spahn zur\u00fcck, warum nicht die ganze CDU?", "327": "Am Ende gewinnt die Korruption bei der WM", "328": "Messi oder Yamal, wer wird der GOAT?", "329": "Die Messi-Yamal Matrix-Verschw\u00f6rung", "330": "CSD-ok oder fetisch", "331": "Unterschied CSD und Zoo", "332": "Ferrari Luce verkauft", "333": "Die Zuckersteuer", "334": "Der Hamburger Topverdiener", "335": "Lebkuchen im August", "336": "Sommerinterview mit Friedrich Merz", "337": "Dienstleistungen - Jeder Furz kostet", "338": "Auswandern - die neuste Modeerscheinung", "339": "Vier VW Werke werden geschlossen", "340": "Hausaufgaben nur noch mit KI", "341": "Deindustrialisierung - Audi Werk Neckarsulm stirbt", "342": "JP Kr\u00e4mer im Wife Beater Shirt", "343": "Das Cybercab", "344": "Wer kann sich den Sprit noch leisten bei 2,49\u20ac", "345": "Lars Klingbeils Schwei\u00dfdetektor", "346": "Nike Aktie - Go woke, go broke", "347": "iphone duo - 2000\u20ac Problem was vorher niemand hatte", "348": "Berlin nach der Wahl", "349": "Das Khalifat Berlin", "350": "Zuckersteuer", "351": "SPD Neuwahlen", "352": "Tesla roadstar fliegt", "353": "Generation Influencer", "354": "Der L\u00f6we und die nassen Hunde", "355": "barbarische Sch\u00fclerproteste", "356": "Barbaren in Paris", "357": "Absurde Forderungen der IG Metall", "358": "Mike Tyson bei Lidl", "359": "IG Metall ruiniert unsere Zugpferde", "360": "IG Metall geh\u00f6rt abgeschafft", "361": "Was ist der Unterschied zwischen IG Metall und der Mafia?", "2000": "Andreas", "2001": "Anna", "2002": "Michael", "2003": "Julia", "2004": "Thomas", "2005": "Sarah", "2006": "Markus", "2007": "Lisa", "2008": "Stefan", "2009": "Laura", "2010": "Daniel", "2011": "Katharina", "2012": "Sebastian", "2013": "Sophie", "2014": "Patrick", "2015": "Claudia", "2016": "Tobias", "2017": "Jennifer", "2018": "Ren\u00e9", "2019": "Vanessa", "2020": "Christian", "2021": "Melanie", "2022": "Kevin", "2023": "Sabrina", "2024": "Marcel", "2025": "Nicole", "2026": "Dennis", "2027": "Christina", "2028": "Alexander", "2029": "Maria", "2030": "Jan", "2031": "Sandra", "2032": "Simon", "2033": "Nadine", "2034": "Tim", "2035": "Melanie", "2036": "Nico", "2037": "Leonie", "2038": "Florian", "2039": "Franziska", "2040": "Benjamin", "2041": "Michelle", "2042": "David", "2043": "Jasmin", "2044": "Lukas", "2045": "Eva", "2046": "Philipp", "2047": "Nina", "2048": "Oliver", "2049": "Patricia", "2050": "Felix", "2051": "Stefanie", "2052": "Kai", "2053": "Johanna", "2054": "Dennis", "2055": "Elena", "2056": "Marcel", "2057": "Bianca", "2058": "Fabian", "2059": "Alina", "2060": "Max", "2061": "Lea", "2062": "Jonathan", "2063": "Carmen", "2064": "Leon", "2065": "Theresa", "2066": "Robin", "2067": "Susanne", "2068": "Moritz", "2069": "Daniela", "2070": "Dominic", "2071": "Svenja", "2072": "Julian", "2073": "Pia", "2074": "Sven", "2075": "Tanja", "2076": "Christian", "2077": "Miriam", "2078": "Dennis", "2079": "Carina", "2080": "Matthias", "2081": "Yvonne", "2082": "Martin", "2083": "Heike", "2084": "Jens", "2085": "Anja", "2086": "Marco", "2087": "Denise", "2088": "Sascha", "2089": "Melanie", "2090": "Erik", "2091": "Charlotte", "2092": "Niklas", "2093": "Elisa", "2094": "Vincent", "2095": "Monika", "2096": "Paul", "2097": "Ines", "2098": "Felix", "2099": "Christine"};
+    const NR_LOOKUP = {"1": "Die Funktionskleidung", "2": "Die Direktheit", "3": "Die Tatort-Religiosit\u00e4t", "4": "Sto\u00dfl\u00fcften", "5": "Hausschuhe f\u00fcr G\u00e4ste", "6": "Das haben wir schon immer so gemacht", "7": "Dienst ist Dienst", "8": "Der Hefter-Fetisch", "9": "Termintreue", "10": "Laminier-Wahn", "11": "Die Brot-Kultur", "12": "Schorle-Alles", "13": "Spargelzeit", "14": "Abendbrot", "15": "Die Ampel-Disziplin", "16": "Direktheit", "17": "Das Auto als Heiligtum", "18": "M\u00fclltrennung als Extremsport", "19": "Kein Bargeld, keine Chance", "20": "Die Vereinsmeierei", "21": "Der Mallorca-Kegelclub", "22": "Sandalen mit Socken", "23": "Die Wandergruppe \u201eAlpengl\u00fcck\u201c", "24": "Der Handtuch-Reservierer", "25": "Der Berliner Techno-Hipster", "26": "Der \u201eVanlife\u201d-Aussteiger", "27": "Der Elektroauto-Missionar", "28": "Der Fitness-Influencer aus dem Dorf", "29": "Der Blockwart-Nachbar", "30": "Der Anzeige ist raus-Typ", "31": "Der DB-Wutb\u00fcrger", "32": "Der Grillmeister", "33": "Die Bio-Mami", "34": "Der Feierabendbier-Verteidiger", "35": "Der Wiesn-Tourist", "36": "Der Sparkassen-Anleger", "37": "Die Kehrwoche-Aufsicht", "38": "Der passiv-aggressive Treppenhaus-Zettel", "39": "Das \u201eMahlzeit\u201c-Rufen im B\u00fcroflur", "40": "Die Angst vor \u201eDurchzug\u201c", "41": "Der Kassen-Stress (Einr\u00e4umen gegen die Zeit)", "42": "\u201eTja\u201c \u2013 Die universelle Antwort", "43": "Der Schilderwald-Verteidiger", "44": "Die \u201eWo kommen Sie eigentlich her\u201c-Frage", "45": "Der Baumarkt-Samstag", "46": "P\u00fcnktlichkeit (5 Min. vor der Zeit)", "47": "Der \u201eHaben wir das schriftlich\u201c-Kollege", "48": "Die Sonntagsruhe-Polizei", "49": "Der Fahrradweg-Sheriff", "50": "Die \u00dcber-Versicherung f\u00fcr alles", "51": "Die Pfandflaschen-Jagd", "52": "Die Ruhe im Speisewagen", "53": "Der Umzugs-Helfer-Stress", "54": "Die Parkplatz-Suche", "55": "Der Versicherungs-Check", "56": "Die deutsche Gr\u00fcndlichkeit", "57": "Der Kaffee-Snob", "58": "Die Fensterputz-Eskalation", "59": "Der Vereinsausflug", "60": "Die Handtuch-Mafia", "61": "Der \u201eDas ist doch noch gut\u201c-Sparer", "62": "Der \u201eWir fahren \u00fcber Nacht\u201c-Urlauber", "63": "Der Beh\u00f6rden-Marathon", "64": "Der \u201eAlles Bio, oder was\u201c-Eink\u00e4ufer", "65": "Der Tatort-Experte", "66": "Der Sonntags-Spazierg\u00e4nger", "67": "Der Hobby-Meteorologe (Regenradar-Check)", "68": "Die \u201eNur gucken\u201d-Shopping-Tour", "69": "Der \u201eDas ist deutsche Wertarbeit\u201d-Sager", "70": "Der Kleingarten-Vorstand", "71": "Das Fax-Ger\u00e4t im Amt", "72": "\u201eSchatzi\u201c-Paare im Partnerlook", "73": "Der Laubbl\u00e4ser-Fanatiker", "74": "Die Landlust-Idylle-Leserin", "75": "Der \u201eWir schenken uns nichts\u201c-L\u00fcgner", "76": "\u201eBier ist ein Grundnahrungsmittel\u201c", "77": "Der Kreuzfahrt-Rentner", "78": "Die Funkloch-Verzweiflung im Zug", "79": "Der \u201eFr\u00fcher war mehr Lametta\u201c-Nostalgiker", "80": "Der \u201eDarf ich mal vorbei\u201c-Dr\u00e4ngler", "81": "Der Schnitzel-Gr\u00f6\u00dfen-Check", "82": "\u201eMan g\u00f6nnt sich ja sonst nichts\u201c", "83": "Der Flohmarkt-Feilscher", "84": "Der \u201eOrdnung muss sein\u201c-Vermieter", "85": "Die \u201eDarf man das noch sagen\u201c-Runde", "86": "Der \u201eIch hab das im Internet gelesen\u201c-Experte", "87": "Parkplatz-Reservieren mit dem K\u00f6rper", "88": "Der \u201eMorgenstund hat Gold im Mund\u201c-Typ", "89": "Der Adventskranz-Wettbewerb", "90": "Der \u201eDas wird man wohl noch sagen d\u00fcrfen\u201c-Stammtischler", "91": "Der \u201eIch bin kein Experte, aber...\u201c-Besserwisser", "92": "Die \u201eWir m\u00fcssen uns mal wieder treffen\u201c-L\u00fcge", "93": "Der \u201eDamals im Ferienlager\u201c-Erz\u00e4hler", "94": "Der \u201eDas lohnt sich nicht mehr\u201c-Rentner", "95": "Der \u201eIch hab\u2019s euch ja gesagt\u201c-Pessimist", "96": "Der \u201eDas ist mir zu modern\u201c-Verweigerer", "97": "Der \u201eWir sind doch alle erwachsen\u201c-Konfliktscheue", "98": "Der \u201eDas war ein Schn\u00e4ppchen\u201c-Angeber", "99": "Der \u201eIch kenn da jemanden\u201c-Netzwerker", "100": "Der \u201eEigentlich bin ich ja ganz anders\u201c-Selbstbetr\u00fcger", "101": "Talahon", "102": "Wehrdienstverweigerer", "103": "Bali Yoga Retreat", "104": "Vibe Coder", "105": "Chaya in Frankfurt", "106": "Betriebsrat", "107": "Porschefahrer", "108": "Thermomix", "109": "Digga", "110": "Katzenmami", "111": "Mops", "112": "Klimaaktivist", "113": "DSGVO", "114": "Pattaya Urlaub", "115": "Bierleiche", "116": "Pilates", "117": "Mein Nervensystem", "118": "Longevity Trend", "119": "Verschw\u00f6rungstheoretiker", "120": "Bitcoin Maxi", "121": "Gendern", "122": "Das Arschgeweih", "123": "Das Augenbrauenpiercing", "124": "Chaya sagt mach kein Auge", "125": "Klopapierrolle", "126": "Handschlag als Gru\u00df", "127": "Haartransplantation T\u00fcrkei", "128": "Proteinprodukte Regal", "129": "Demeter", "130": "Des deutschen liebstes Kind", "131": "Shisha Boys", "132": "Das Du anbieten", "133": "OnlyFans Girl", "134": "Stringtanga 2nd Hand Ebay", "135": "Tinder Girl", "136": "Tinder Guy", "137": "Tinder Date sieht anders aus", "138": "Wer zahlt beim Tinder Date", "139": "GNTM Fan", "140": "Gym Girl", "141": "Gym Guy", "142": "Hyrox", "143": "Tight Pants Typ", "144": "Bachata T\u00e4nzer", "145": "Bachata T\u00e4nzerin", "146": "Twerkerin", "147": "DJ Fan Girl", "148": "DJ Fan Guy", "149": "Kiffer", "150": "Deutschrapper", "151": "Bootsschuhe", "152": "Zu alt f\u00fcr Skaterklamotten", "153": "Mama und Tochter in Disko", "154": "Fj\u00e4llr\u00e4ven K\u00c5NKEN Rucksack", "155": "20 Kaffee am Tag", "156": "Tussi mit vielen kleinen Tattoos", "157": "Veganes Steak", "158": "Papierstrohhalm", "159": "Pornos\u00fcchtiger", "160": "Unfallgaffer", "161": "Botox Frau", "162": "Botox Mann", "163": "Alternative Lifestyle", "164": "Silikonbr\u00fcste", "165": "Face Lifting", "166": "Schlauchboot Lippen", "167": "Fake Louis Vuitton Tasche", "168": "TikTok S\u00fcchtig", "169": "Insta S\u00fcchtig", "170": "Hipster", "171": "Jutebeutel", "172": "Rocker", "173": "Biker Gruss", "174": "Silberl\u00f6ffel im Mund", "175": "Gammler", "176": "GEZ", "177": "Technom\u00e4dchen", "178": "Technojunge", "179": "Love Parade", "180": "Buffaloschuhe", "181": "Klimakleber", "182": "CDU", "183": "SPD", "184": "FDP", "185": "Die Gr\u00fcnen", "186": "AFD", "187": "Junge Union", "188": "B\u00fcrokratie", "189": "Hauptschule", "190": "Realschule", "191": "Gymnasium", "192": "Waldorfschule", "193": "Privatschule", "194": "Gesamtschule", "195": "Sonderschule", "196": "Berufsschule", "197": "Home Office", "198": "Schwarzarbeit", "199": "Baustelle", "200": "Tankstelle", "201": "Boxautomat", "202": "Autoscooter", "203": "Bierzelt", "204": "Bauchladen JGA", "205": "Sonntagsgarten", "206": "Karmapunkte", "207": "Wahlversprechen", "208": "Kurzarmhemd", "209": "Karohemd", "210": "Spaghetti Bolognese", "211": "IKEA", "212": "Lidl", "213": "Aldi", "214": "Rewe", "215": "Edeka", "216": "Spar", "217": "Norma", "218": "Tegut", "219": "Penny", "220": "Netto", "221": "Corona Leugner", "222": "Long Covid", "223": "Hypochonder", "224": "Fu\u00dfballfan", "225": "Hobbyg\u00e4rtner", "226": "Bierk\u00f6nig", "227": "Trichtersaufen", "228": "J\u00e4gerbomb", "229": "Hobby Horsing", "230": "Smart Home", "231": "rasierte Arme", "232": "Augenkontakt beim Ansto\u00dfen", "233": "Sitzfussballer", "234": "deutsche K\u00fcche", "235": "Negerkuss", "236": "Faxger\u00e4t", "237": "Ruhetag", "238": "Heimwerker nach 22 Uhr", "239": "Reinheitsgebot", "240": "Sauna", "241": "Kollege in Sauna", "242": "Kaffee und Kuchen", "243": "Helene Fischer", "244": "Florian Silbereisen", "245": "Gartenzwerg", "246": "Antifa", "247": "Politische Korrektheit", "248": "IG Metall", "249": "Fasching", "250": "Karneval", "251": "Wandteller", "252": "Schult\u00fcte", "253": "Kuckucksuhr", "254": "Campingurlaub", "255": "Spaghettieis", "256": "D\u00f6ner macht sch\u00f6ner", "257": "Flohmarkt", "258": "Sozialstaat", "259": "Ausl\u00e4nder willkommen", "260": "Hartz IV", "261": "Spritpreise", "262": "Steuern \u00fcberall", "263": "Handwerker-Termin", "264": "Arbeitsamt", "265": "T\u00fcr mit Ellbogen aufmachen", "266": "Energiewende", "267": "Gr\u00fcne Energie", "268": "Sperrm\u00fcll", "269": "Atomkraft", "270": "Schrebergarten", "271": "Balkonien", "272": "Bibione Urlaub", "273": "Silvesterknaller", "274": "Spieleabend", "275": "Mensch \u00e4rgere dich nicht", "276": "Brettspiele", "277": "Gesellschaftsabend", "278": "Kolleginnen", "279": "Deutscher Small Talk", "280": "Hundemama", "281": "Deutscher Schlager", "282": "M\u00fcsli", "283": "Nahrungserg\u00e4nzungsmittel", "284": "Feierabendbier", "285": "Datenschutz", "286": "Heizkosten", "287": "E-Scooter", "288": "Deutsche Bahn", "289": "Ja ja", "290": "Weihnachtsmarktpreise", "291": "Stadtbilddebatte", "292": "DSDS-Fan", "293": "Alles Toxisch", "294": "people pleaser", "295": "Basic Bee", "296": "Fr\u00fchst\u00fcck ans Bett", "297": "Friedrich Merz", "298": "B\u00fcrgergeld", "299": "Die Linke", "300": "Ferrari Luce", "301": "Eastpack-Rucksack", "302": "Virtue Signaling", "303": "Nagel Tips", "304": "D\u00f6nerbude", "305": "D\u00f6ner mit alles und scharf", "306": "Body Shaming", "307": "Ja Schatz", "308": "Schatz, lass uns das analysieren", "309": "Birkenstocks", "310": "Barber Shop", "311": "Dreads", "312": "Waxing", "313": "Sugaring", "314": "Lasern", "315": "T\u00fcrkeireise", "316": "T\u00fcrkeireise inkl. Haartransplantation", "317": "Socken und Boxer neben dem Bett", "318": "Elon verklagt ZDF, zurecht!", "319": "Christiano Ronaldo", "320": "Ventilator statt Klimaanlage in Deutschland", "321": "Heidi Reichninnek", "322": "Dachgeschosswohnung", "323": "Selbst\u00e4ndigkeit", "324": "Jens Spahn", "325": "WM Finale 2026", "326": "Warum tritt nur Jens Spahn zur\u00fcck, warum nicht die ganze CDU?", "327": "Am Ende gewinnt die Korruption bei der WM", "328": "Messi oder Yamal, wer wird der GOAT?", "329": "Die Messi-Yamal Matrix-Verschw\u00f6rung", "330": "CSD-ok oder fetisch", "331": "Unterschied CSD und Zoo", "332": "Ferrari Luce verkauft", "333": "Die Zuckersteuer", "334": "Der Hamburger Topverdiener", "335": "Lebkuchen im August", "336": "Sommerinterview mit Friedrich Merz", "337": "Dienstleistungen - Jeder Furz kostet", "338": "Auswandern - die neuste Modeerscheinung", "339": "Vier VW Werke werden geschlossen", "340": "Hausaufgaben nur noch mit KI", "341": "Deindustrialisierung - Audi Werk Neckarsulm stirbt", "342": "JP Kr\u00e4mer im Wife Beater Shirt", "343": "Das Cybercab", "344": "Wer kann sich den Sprit noch leisten bei 2,49\u20ac", "345": "Lars Klingbeils Schwei\u00dfdetektor", "346": "Nike Aktie - Go woke, go broke", "347": "iphone duo - 2000\u20ac Problem was vorher niemand hatte", "348": "Berlin nach der Wahl", "349": "Das Khalifat Berlin", "350": "Zuckersteuer", "351": "SPD Neuwahlen", "352": "Tesla roadstar fliegt", "353": "Generation Influencer", "354": "Der L\u00f6we und die nassen Hunde", "355": "barbarische Sch\u00fclerproteste", "356": "Barbaren in Paris", "357": "Absurde Forderungen der IG Metall", "358": "Mike Tyson bei Lidl", "359": "IG Metall ruiniert unsere Zugpferde", "360": "IG Metall geh\u00f6rt abgeschafft", "361": "Was ist der Unterschied zwischen IG Metall und der Mafia?", "2000": "Andreas", "2001": "Anna", "2002": "Michael", "2003": "Julia", "2004": "Thomas", "2005": "Sarah", "2006": "Markus", "2007": "Lisa", "2008": "Stefan", "2009": "Laura", "2010": "Daniel", "2011": "Katharina", "2012": "Sebastian", "2013": "Sophie", "2014": "Patrick", "2015": "Claudia", "2016": "Tobias", "2017": "Jennifer", "2018": "Ren\u00e9", "2019": "Vanessa", "2020": "Christian", "2021": "Melanie", "2022": "Kevin", "2023": "Sabrina", "2024": "Marcel", "2025": "Nicole", "2026": "Dennis", "2027": "Christina", "2028": "Alexander", "2029": "Maria", "2030": "Jan", "2031": "Sandra", "2032": "Simon", "2033": "Nadine", "2034": "Tim", "2035": "Melanie", "2036": "Nico", "2037": "Leonie", "2038": "Florian", "2039": "Franziska", "2040": "Benjamin", "2041": "Michelle", "2042": "David", "2043": "Jasmin", "2044": "Lukas", "2045": "Eva", "2046": "Philipp", "2047": "Nina", "2048": "Oliver", "2049": "Patricia", "2050": "Felix", "2051": "Stefanie", "2052": "Kai", "2053": "Johanna", "2054": "Dennis", "2055": "Elena", "2056": "Marcel", "2057": "Bianca", "2058": "Fabian", "2059": "Alina", "2060": "Max", "2061": "Lea", "2062": "Jonathan", "2063": "Carmen", "2064": "Leon", "2065": "Theresa", "2066": "Robin", "2067": "Susanne", "2068": "Moritz", "2069": "Daniela", "2070": "Dominic", "2071": "Svenja", "2072": "Julian", "2073": "Pia", "2074": "Sven", "2075": "Tanja", "2076": "Christian", "2077": "Miriam", "2078": "Dennis", "2079": "Carina", "2080": "Matthias", "2081": "Yvonne", "2082": "Martin", "2083": "Heike", "2084": "Jens", "2085": "Anja", "2086": "Marco", "2087": "Denise", "2088": "Sascha", "2089": "Melanie", "2090": "Erik", "2091": "Charlotte", "2092": "Niklas", "2093": "Elisa", "2094": "Vincent", "2095": "Monika", "2096": "Paul", "2097": "Ines", "2098": "Felix", "2099": "Christine", "362": "Arbeitslos durch KI", "363": "Weihnachtskalender", "364": "Weihnachtsgeschenke auf den letzten Dr\u00fccker", "365": "Der sch\u00f6nste Adventskranz"};
     let _queueNr = null;
     let _currentReihenfolge = [];
 

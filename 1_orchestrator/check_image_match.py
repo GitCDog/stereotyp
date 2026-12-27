@@ -31,7 +31,7 @@ def check_match(image_path: Path, stereotyp: str) -> tuple[bool, str]:
         f"Schau dir dieses Bild an: {image_path}\n\n"
         f"Es soll ein Instagram-Reel-Cover für den deutschen Stereotypen-Humor-Content "
         f"zum Thema \"{stereotyp}\" sein.\n\n"
-        f"Die Bilder sind KI-generierte Szenen (oft fotorealistisch, meist mit großem Titel-Text) – das ist korrekt. "
+        f"Die Bilder sind KI-generierte gezeichnete Cartoon-Szenen (Satire-Zeichnungen, meist mit großem Titel-Text) – das ist korrekt. "
         f"Screenshots, Werbeprospekte, Produktfotos, Laptop-/Handy-Mockups oder Shop-Anzeigen sind dagegen IMMER falsch. "
         f"Passt das Bild klar und direkt zu diesem Stereotyp? "
         f"Antworte NUR mit 'JA' oder 'NEIN', dann ein Doppelpunkt, dann max. 1 Satz Begründung."

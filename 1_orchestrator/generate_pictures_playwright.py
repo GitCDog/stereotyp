@@ -75,9 +75,9 @@ def build_prompt(nr: str, stereotyp: str) -> str | None:
     text = re.sub(r"\s+", " ", story_file.read_text(encoding="utf-8").strip())
     if 2000 <= nr_int <= 2099:
         return (
-            f'{nr_int}. erstelle ein portrait-bild (1024x1536) im Stil einer modernen flachen Illustration. '
+            f'{nr_int}. erstelle ein portrait-bild (1024x1536) im Stil einer gezeichneten Cartoon-Illustration (klassische Satire-Zeichnung, sichtbare Konturlinien, KEIN Foto, KEIN fotorealistischer Look). '
             f'Zeige eine Person passend zum deutschen Namen "{stereotyp}" und zur folgenden Story. '
-            f'Die Person soll realistisch und unscheinbar aussehen – kein model, kein idealtyp, normaler alltags-mensch. '
+            f'Die Person soll unscheinbar aussehen – kein model, kein idealtyp, normaler alltags-mensch. '
             f'Oben links nur den Namen "{stereotyp}" in grosser, dunkler moderner Schrift – kein weiterer Text im Bild, kein Titel. '
             f'Hintergrund: organische abstrakte Formen in gedaempften Farben, passend zur Stimmung der Story. '
             f'Die Person, Mimik, Kleidung, Koerpersprache und Hintergrundfarben sollen die Story widerspiegeln. '
@@ -88,7 +88,10 @@ def build_prompt(nr: str, stereotyp: str) -> str | None:
         f'{nr_int}. erstelle ein bild (1024x1536) dazu, nicht düster und nicht böse '
         f'und nehme nicht so viel text in das bild rein, '
         f'verändere die szene und personen im vergleich zum vorherigen bild, '
-        f'stelle realistische alltagsmenschen dar – keine models, keine attraktiven idealtypen, '
+        f'STIL: gezeichnete Cartoon-Illustration im Stil klassischer Satire-Zeichnungen (wie früher in Zeitungen und Magazinen) – '
+        f'sichtbare Konturlinien, handgezeichneter Charakter, flache Farbflächen, übertriebene aber sympathische Gesichter. '
+        f'KEIN Foto, KEIN fotorealistischer Look, KEINE 3D-Render, KEINE Hochglanz-Optik. '
+        f'Die Figuren sind normale Alltagsmenschen – keine models, keine attraktiven idealtypen, '
         f'normale körper, verschiedene altersgruppen (20-65 jahre), unscheinbares aussehen wie echte deutsche, '
         f'{image_hint(nr_int)}Titel "{title}". {TITLE_STYLE}. Story: "{text}"'
     )
