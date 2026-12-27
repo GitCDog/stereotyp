@@ -709,7 +709,7 @@ def pipeline_continue():
             log.append("⏳ Video rendern...")
             set_task("running", f"Video für #{nr} rendern...", 52, log=list(log))
             run_script(["generate_videos.py", "--story", nr, "--subtitles",
-                        "--bg-music", "Demeter - O.P..mp3", "--bg-music-volume", "0.2"])
+                        "--bg-music", "Demeter - O.P..mp3", "--bg-music-volume", "0.12"])
             log.append("✅ Video fertig + Cloudinary Upload")
 
             log.append("⏳ Instagram + YouTube posten...")
@@ -853,7 +853,7 @@ def generate_video():
                 pct = int((i / total) * 88) + 5
                 log[i] = f"🎬 #{nr}  {name}"
                 set_task("running", f"{i}/{total} – rendere #{nr}: {name}...", pct, log=list(log))
-                run_script(["generate_videos.py", "--story", str(nr), "--subtitles", "--bg-music", "Demeter - O.P..mp3", "--bg-music-volume", "0.2"])
+                run_script(["generate_videos.py", "--story", str(nr), "--subtitles", "--bg-music", "Demeter - O.P..mp3", "--bg-music-volume", "0.12"])
                 if _abort_flag.is_set():
                     log[i] = f"⏹️ #{nr}  {name}"
                     set_task("idle", "Abgebrochen", 0, log=list(log))
@@ -990,7 +990,7 @@ def smart_post():
                 log.append("⏳ Video rendern...")
                 set_task("running", f"Video für #{nr} rendern...", 35, log=list(log))
                 run_script(["generate_videos.py", "--story", nr, "--subtitles",
-                            "--bg-music", "Demeter - O.P..mp3", "--bg-music-volume", "0.2"])
+                            "--bg-music", "Demeter - O.P..mp3", "--bg-music-volume", "0.12"])
                 log.append("✅ Video + Cloudinary Upload")
             else:
                 log.append("✅ Video vorhanden")
@@ -1547,7 +1547,7 @@ def sofort_posten():
             else:
                 set_task("running", f"[7/8] Video #{new_nr} rendern (ffmpeg + Untertitel)...", 63)
                 append_log(f"⏳ [7/8] Video rendern mit Karaoke-Untertiteln...")
-                run_script_logged(["generate_videos.py", "--story", new_nr, "--subtitles", "--bg-music", "Demeter - O.P..mp3", "--bg-music-volume", "0.2"])
+                run_script_logged(["generate_videos.py", "--story", new_nr, "--subtitles", "--bg-music", "Demeter - O.P..mp3", "--bg-music-volume", "0.12"])
                 append_log(f"✅ [7/8] Video gerendert")
 
             # Git sync: sicherstellen dass CSV-Push vor dem Post erfolgreich war

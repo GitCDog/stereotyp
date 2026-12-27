@@ -317,7 +317,7 @@ def create_video(nr: int, stereotyp: str, config: dict, logger: logging.Logger,
     # Hintergrundmusik mixen (optional)
     bg_music = config.get("bg_music")
     if bg_music and Path(bg_music).exists():
-        bg_vol = config.get("bg_music_volume", 0.3)
+        bg_vol = config.get("bg_music_volume", 0.12)
         output_path = mix_background_music(output_path, bg_music, bg_vol, ffmpeg, logger)
 
     # Cloudinary Upload
@@ -382,7 +382,7 @@ def main():
     parser.add_argument("--subtitles", action="store_true", help="Burned-in Untertitel via Whisper")
     parser.add_argument("--subtitle-words", type=int, default=5, help="Wörter pro Untertitel-Block (default: 5)")
     parser.add_argument("--bg-music", type=str, default="", help="Pfad zur Hintergrundmusik-Datei")
-    parser.add_argument("--bg-music-volume", type=float, default=0.3, help="Lautstärke der Musik (0.0–1.0, default: 0.3)")
+    parser.add_argument("--bg-music-volume", type=float, default=0.12, help="Lautstärke der Musik (0.0–1.0, default: 0.12)")
     parser.add_argument("--no-push", action="store_true", help="Kein automatischer Git Push")
     parser.add_argument("--config", default="config.yaml")
     args = parser.parse_args()
